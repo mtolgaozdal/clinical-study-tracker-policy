@@ -27,6 +27,7 @@ Performans Verileri: Uygulama hatalarını gidermek için kilitlenme raporları 
 
 7. İletişim Bu gizlilik politikası veya veri uygulamalarımız hakkında sorularınız için bizimle iletişime geçebilirsiniz: E-posta: clinicalstudytracker@gmail.com
 
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 PRIVACY POLICY: Clinical Study Tracker
 Last Updated: January 11, 2026
